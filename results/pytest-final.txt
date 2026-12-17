@@ -1,0 +1,57 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /Users/macbook/MUST/Softwarequality asurance & testing/Lab14/lab14-ai-qa/venv/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /Users/macbook/MUST/Softwarequality asurance & testing/Lab14/lab14-ai-qa
+configfile: pyproject.toml
+testpaths: tests_ai, test_check_staff.py
+collecting ... collected 47 items
+
+tests_ai/test_validators.py::test_valid_email_simple PASSED              [  2%]
+tests_ai/test_validators.py::test_valid_email_minimal_domain PASSED      [  4%]
+tests_ai/test_validators.py::test_valid_email_with_dots_and_subdomain PASSED [  6%]
+tests_ai/test_validators.py::test_email_without_at_rejected PASSED       [  8%]
+tests_ai/test_validators.py::test_email_multiple_at_rejected PASSED      [ 10%]
+tests_ai/test_validators.py::test_email_second_at_in_domain_rejected PASSED [ 12%]
+tests_ai/test_validators.py::test_email_no_dot_after_at_rejected PASSED  [ 14%]
+tests_ai/test_validators.py::test_email_dot_only_before_at_rejected PASSED [ 17%]
+tests_ai/test_validators.py::test_email_empty_local_part_rejected PASSED [ 19%]
+tests_ai/test_validators.py::test_email_empty_string_rejected PASSED     [ 21%]
+tests_ai/test_validators.py::test_email_test_domain_rejected PASSED      [ 23%]
+tests_ai/test_validators.py::test_email_uppercase_test_domain_rejected PASSED [ 25%]
+tests_ai/test_validators.py::test_email_at_dot_com_literal_spec PASSED   [ 27%]
+tests_ai/test_validators.py::test_password_weak_short_with_digit_and_letter PASSED [ 29%]
+tests_ai/test_validators.py::test_password_weak_exactly_seven_chars PASSED [ 31%]
+tests_ai/test_validators.py::test_password_medium_letters_only_eight_chars PASSED [ 34%]
+tests_ai/test_validators.py::test_password_medium_digits_only_eight_chars PASSED [ 36%]
+tests_ai/test_validators.py::test_password_medium_symbols_only_eight_chars PASSED [ 38%]
+tests_ai/test_validators.py::test_password_strong_exactly_eight_chars_letter_and_digit PASSED [ 40%]
+tests_ai/test_validators.py::test_password_strong_longer_password PASSED [ 42%]
+tests_ai/test_validators.py::test_password_weak_empty PASSED             [ 44%]
+test_check_staff.py::test_u1_exact_duplicate_is_found PASSED             [ 46%]
+test_check_staff.py::test_u1_clean_rows_have_no_duplicates PASSED        [ 48%]
+test_check_staff.py::test_u2_same_staff_id_different_person_is_found PASSED [ 51%]
+test_check_staff.py::test_u2_same_staff_id_same_person_is_not_flagged PASSED [ 53%]
+test_check_staff.py::test_c1_required_email_empty_is_found PASSED        [ 55%]
+test_check_staff.py::test_c1_placeholder_room_misspelled_is_found PASSED [ 57%]
+test_check_staff.py::test_c1_ext_phone_zero_placeholder_is_found PASSED  [ 59%]
+test_check_staff.py::test_c1_clean_row_has_no_violation PASSED           [ 61%]
+test_check_staff.py::test_c1_optional_fields_truly_empty_are_not_violations PASSED [ 63%]
+test_check_staff.py::test_v2_multiple_emails_in_one_cell_is_found PASSED [ 65%]
+test_check_staff.py::test_v4_room_with_latin_suffix_is_found PASSED      [ 68%]
+test_check_staff.py::test_v6_hire_date_after_as_of_is_found PASSED       [ 70%]
+test_check_staff.py::test_v_hire_date_exactly_on_as_of_is_clean PASSED   [ 72%]
+test_check_staff.py::test_v_clean_row_with_cyrillic_room_suffix_has_no_violation PASSED [ 74%]
+test_check_staff.py::test_k1_latin_letter_in_firstname_is_found PASSED   [ 76%]
+test_check_staff.py::test_k2_trailing_space_in_lastname_is_found PASSED  [ 78%]
+test_check_staff.py::test_k4_education_outside_list_is_found PASSED      [ 80%]
+test_check_staff.py::test_k_clean_hyphenated_name_has_no_violation PASSED [ 82%]
+test_check_staff.py::test_a1_unknown_unit_id_is_found PASSED             [ 85%]
+test_check_staff.py::test_a2_unit_name_mismatch_is_found PASSED          [ 87%]
+test_check_staff.py::test_a_clean_row_matching_directory_has_no_violation PASSED [ 89%]
+test_check_staff.py::test_t1_updated_before_cutoff_is_found PASSED       [ 91%]
+test_check_staff.py::test_t_updated_exactly_on_cutoff_is_clean PASSED    [ 93%]
+test_check_staff.py::test_t_invalid_date_is_not_flagged_by_timeliness PASSED [ 95%]
+test_check_staff.py::test_k1_anonymity_singleton_row_is_found PASSED     [ 97%]
+test_check_staff.py::test_k1_anonymity_shared_combination_has_no_singleton PASSED [100%]
+
+============================== 47 passed in 0.02s ==============================
