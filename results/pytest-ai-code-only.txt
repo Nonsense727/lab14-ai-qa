@@ -1,0 +1,20 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /Users/macbook/MUST/Softwarequality asurance & testing/Lab14/lab14-ai-qa/venv/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /Users/macbook/MUST/Softwarequality asurance & testing/Lab14/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 11 items
+
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_no_at_is_false PASSED [  9%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_multiple_at_is_true_current_behavior PASSED [ 18%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_no_dot_after_at_is_true_current_behavior PASSED [ 27%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_empty_local_is_true_current_behavior PASSED [ 36%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_test_domain_is_false PASSED [ 45%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_uppercase_test_domain_is_true_current_behavior PASSED [ 54%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_a_at_dot_com_is_true PASSED [ 63%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_password_weak_short PASSED [ 72%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_password_medium_letters_only PASSED [ 81%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_password_strong_letter_and_digit PASSED [ 90%]
+tests_ai_code_only/test_validators_code_only.py::test_codeonly_password_medium_digits_only PASSED [100%]
+
+============================== 11 passed in 0.01s ==============================
