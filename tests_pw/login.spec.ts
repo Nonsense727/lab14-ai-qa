@@ -14,5 +14,15 @@ test(`id локатор — ${DEMO}`, async ({ page }) => {
   await page.locator('#loginBtn').click();
 });
 
-// TODO Ажил 3: AI-ийн санал болгосон (self-healing) локатортой тест
-// TODO Ажил 3: getByRole('button', { name: 'Нэвтрэх' }) семантик локатортой тест
+// Ажил 3: AI-ийн санал болгосон (self-healing) локатор — prompts/ajil3.md
+// Үндэслэл: v2 DOM-д btn-primary класстай цорын ганц элемент; type="submit" баталгаажуулна.
+test('self-healed locator (AI) — demo-v2.html', async ({ page }) => {
+  await page.goto(pageUrl('demo-v2.html'));
+  await page.locator('button.btn-primary').click();
+});
+
+// Ажил 3: семантик локатор — DEMO хувьсагчаар v1/v2 хоёуланд нь ажиллана
+test(`семантик локатор getByRole — ${DEMO}`, async ({ page }) => {
+  await page.goto(pageUrl(DEMO));
+  await page.getByRole('button', { name: 'Нэвтрэх' }).click();
+});
