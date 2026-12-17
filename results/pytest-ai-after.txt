@@ -1,0 +1,30 @@
+============================= test session starts ==============================
+platform darwin -- Python 3.12.14, pytest-8.4.2, pluggy-1.7.0 -- /Users/macbook/MUST/Softwarequality asurance & testing/Lab14/lab14-ai-qa/venv/bin/python3.12
+cachedir: .pytest_cache
+rootdir: /Users/macbook/MUST/Softwarequality asurance & testing/Lab14/lab14-ai-qa
+configfile: pyproject.toml
+collecting ... collected 21 items
+
+tests_ai/test_validators.py::test_valid_email_simple PASSED              [  4%]
+tests_ai/test_validators.py::test_valid_email_minimal_domain PASSED      [  9%]
+tests_ai/test_validators.py::test_valid_email_with_dots_and_subdomain PASSED [ 14%]
+tests_ai/test_validators.py::test_email_without_at_rejected PASSED       [ 19%]
+tests_ai/test_validators.py::test_email_multiple_at_rejected PASSED      [ 23%]
+tests_ai/test_validators.py::test_email_second_at_in_domain_rejected PASSED [ 28%]
+tests_ai/test_validators.py::test_email_no_dot_after_at_rejected PASSED  [ 33%]
+tests_ai/test_validators.py::test_email_dot_only_before_at_rejected PASSED [ 38%]
+tests_ai/test_validators.py::test_email_empty_local_part_rejected PASSED [ 42%]
+tests_ai/test_validators.py::test_email_empty_string_rejected PASSED     [ 47%]
+tests_ai/test_validators.py::test_email_test_domain_rejected PASSED      [ 52%]
+tests_ai/test_validators.py::test_email_uppercase_test_domain_rejected PASSED [ 57%]
+tests_ai/test_validators.py::test_email_at_dot_com_literal_spec PASSED   [ 61%]
+tests_ai/test_validators.py::test_password_weak_short_with_digit_and_letter PASSED [ 66%]
+tests_ai/test_validators.py::test_password_weak_exactly_seven_chars PASSED [ 71%]
+tests_ai/test_validators.py::test_password_medium_letters_only_eight_chars PASSED [ 76%]
+tests_ai/test_validators.py::test_password_medium_digits_only_eight_chars PASSED [ 80%]
+tests_ai/test_validators.py::test_password_medium_symbols_only_eight_chars PASSED [ 85%]
+tests_ai/test_validators.py::test_password_strong_exactly_eight_chars_letter_and_digit PASSED [ 90%]
+tests_ai/test_validators.py::test_password_strong_longer_password PASSED [ 95%]
+tests_ai/test_validators.py::test_password_weak_empty PASSED             [100%]
+
+============================== 21 passed in 0.01s ==============================
